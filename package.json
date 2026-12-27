@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-github-token",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Store a GitHub token once and expose the GitHub REST API as a tool to every model and every conversation in DeepSeek Harness / dsh-go.",
   "license": "MIT",
   "author": "Zane Wang <unin@live.cn>",
