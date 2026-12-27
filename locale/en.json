@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "GitHub token",
-    "description": "Store one GitHub personal access token on this device and let every model in every conversation call the GitHub REST API through the github_api tool — repositories, issues, pull requests, files, releases, workflows and search. Paste the token in the conversation details Plugins tab → GitHub token panel and tap Save token; the panel shows the connected account, the remaining calls for the current hour, Test connection and Clear token. The token lives only in the local credential store as GITHUB_TOKEN and never enters configuration or the session log. Clearing the token makes every conversation fail closed until a new one is saved, and the plugin talks to api.github.com only (no GraphQL). Panel input needs dsh-go with view v2; older apps keep a read-only status panel.",
+    "description": "Store one GitHub personal access token on this device and let every model in every conversation call the GitHub REST API through the github_api tool — repositories, issues, pull requests, files, releases, workflows and search. Paste the token in the conversation details Plugins tab → GitHub token panel and tap Save token; the panel shows the connected account, the remaining calls for the current hour, Test connection and Clear token, plus Get token on GitHub and AI-guided setup shortcuts. The token lives only in the local credential store as GITHUB_TOKEN and never enters configuration or the session log. Clearing the token makes every conversation fail closed until a new one is saved, and the plugin talks to api.github.com only (no GraphQL). Panel input needs dsh-go with view v2; older apps keep a read-only status panel.",
     "detail": "docs/DETAIL.md"
   }
 }

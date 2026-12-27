@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "GitHub 令牌",
-    "description": "在手机上存一次 GitHub Personal Access Token，之后任何模型、任何对话都能通过 github_api 工具调用 GitHub REST API——仓库、issue、PR、文件、Release、Actions 和搜索都能用。打开「对话详情 → 插件 → GitHub 令牌」面板，把令牌粘进输入框点「保存令牌」；面板会显示已连接账号、本小时剩余调用次数，并提供「检测连接」和「清除令牌」。令牌只保存在本机凭据库的 GITHUB_TOKEN，不进入配置、也不进入对话记录。清除后所有对话的 GitHub 调用都会失败，直到重新保存；插件只访问 api.github.com，不含 GraphQL。面板输入需要支持视图 v2 的 dsh-go，更老的 App 显示只读状态面板。",
+    "description": "在手机上存一次 GitHub Personal Access Token，之后任何模型、任何对话都能通过 github_api 工具调用 GitHub REST API——仓库、issue、PR、文件、Release、Actions 和搜索都能用。打开「对话详情 → 插件 → GitHub 令牌」面板，把令牌粘进输入框点「保存令牌」；面板会显示已连接账号、本小时剩余调用次数，并提供「检测连接」和「清除令牌」，以及「去 GitHub 获取令牌」和「AI 辅助获取令牌」两个创建入口。令牌只保存在本机凭据库的 GITHUB_TOKEN，不进入配置、也不进入对话记录。清除后所有对话的 GitHub 调用都会失败，直到重新保存；插件只访问 api.github.com，不含 GraphQL。面板输入需要支持视图 v2 的 dsh-go，更老的 App 显示只读状态面板。",
     "detail": "docs/DETAIL.zh.md"
   }
 }
